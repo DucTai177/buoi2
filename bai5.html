@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>B5</title>
+  </head>
+  <body>
+    <form action="">
+      <h2>Khảo sát dịch vụ khách hàng</h2>
+      <label for="tuoi">Độ tuổi của bạn:</label>
+      <input type="text" id="tuoi" />
+      <br /><br />
+
+      <fieldset>
+        <legend>Giới tính của bạn là gì:</legend>
+        <input type="radio" id="nam" name="gioitinh" value="Nam" />
+        <label for="nam">Nam</label><br />
+        <input type="radio" id="nu" name="gioitinh" value="Nữ" />
+        <label for="nu">Nữ</label><br />
+        <input type="radio" id="khac" name="gioitinh" value="Khác" />
+        <label for="khac">Khác</label>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>Dịch vụ bạn đang quan tâm(có thể chọn nhiều)</legend>
+        <input type="checkbox" id="Website" name="dichvu" value="Website" />
+        <label for="Website">Website</label><br />
+        <input type="checkbox" id="Mobile app" name="dichvu" value="Mobile app"
+        />
+        <label for="Mobile app">Mobile app</label><br />
+        <input type="checkbox" id="Marketing" name="dichvu" value="Marketing" />
+        <label for="Marketing">Marketing</label><br />
+      </fieldset>
+      <br />
+
+      <label for="quocgia">Quốc gia đang sinh sống:</label>
+      <select id="quocgia">
+        <option value="--Vui lòng chọn--">--Vui lòng chọn--</option>
+        <option value="VietNam">Việt Nam</option>
+        <option value="Nhật bản">Nhật bản</option>
+        <option value="Hoa Kì">Hoa Kì</option>
+      </select>
+    </form>
+    <br />
+    <input type="submit" value="Gửi thông tin" />
+  </body>
+</html>
